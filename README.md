@@ -4,9 +4,8 @@ A working prototype of the "Find a Class Sponsor" wireframes: marketing pages �
 portal hub → Sponsor Database (table/card views, search, filters, sort, empty state) → Sponsor Profile →
 Request a Sponsor → Submit a Sponsor → Thank-you → My Requests & Submissions (progress trackers, cancel modal, empty states).
 
-No framework: plain TypeScript, a hash router, and one CSS file. Data is mock and saved to localStorage.
-
 ## Run
+
 ```bash
 npm install
 npm run dev        # http://localhost:5173 with live rebuilds
@@ -15,6 +14,7 @@ npm run typecheck
 ```
 
 ## Structure
+
 ```
 src/
   main.ts          router, login modal, global actions
@@ -31,11 +31,3 @@ src/
     submit.ts      Submit a Sponsor + Thank-you
     requests.ts    My Requests & Submissions
 ```
-
-## Routes
-`#/` · `#/find-a-sponsor` · `#/portal` · `#/sponsors` · `#/sponsors/:id` · `#/sponsors/:id/request` ·
-`#/submit` · `#/submit/thanks/:id` · `#/requests?tab=all|request|submission`
-
-## Demo helpers
-The footer has **Reset data** and **Show empty states**. On My Requests, each card has an
-**Advance status (demo)** link that simulates the Center moving it to the next stage.
