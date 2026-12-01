@@ -33,7 +33,7 @@ function card(i: TrackedItem): Raw {
       : html`<footer class="req-actions">
           <button class="linklike" data-details="${i.id}">Details</button>
           ${final ? '' : html`<button class="linklike danger" data-cancel="${i.id}">Cancel ${i.kind}</button>`}
-          ${final ? '' : html`<button class="linklike demo" data-advance="${i.id}" title="Prototype only: simulate a status update">Advance status (demo)</button>`}
+
         </footer>`}
   </article>`;
 }

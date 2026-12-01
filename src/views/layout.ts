@@ -53,9 +53,5 @@ export function shell(view: View, active: string): Raw {
     <main id="main" class="${view.chrome === 'site' ? 'site-main' : 'app-main'}">${view.body}</main>
     <footer class="footer"><div class="wrap">
       <span>Prototype · no real data or authentication</span>
-      <span class="demo-tools">Demo:
-        <button class="linklike" data-action="reset-demo">Reset data</button> ·
-        <button class="linklike" data-action="empty-demo">Show empty states</button>
-      </span>
     </div></footer>`;
 }

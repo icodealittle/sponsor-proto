@@ -545,10 +545,6 @@ function shell(view, active) {
     <main id="main" class="${view.chrome === "site" ? "site-main" : "app-main"}">${view.body}</main>
     <footer class="footer"><div class="wrap">
       <span>Prototype · no real data or authentication</span>
-      <span class="demo-tools">Demo:
-        <button class="linklike" data-action="reset-demo">Reset data</button> ·
-        <button class="linklike" data-action="empty-demo">Show empty states</button>
-      </span>
     </div></footer>`;
 }
 
@@ -675,7 +671,7 @@ function card(i) {
     ${i.cancelled ? "" : html`<footer class="req-actions">
           <button class="linklike" data-details="${i.id}">Details</button>
           ${final ? "" : html`<button class="linklike danger" data-cancel="${i.id}">Cancel ${i.kind}</button>`}
-          ${final ? "" : html`<button class="linklike demo" data-advance="${i.id}" title="Prototype only: simulate a status update">Advance status (demo)</button>`}
+
         </footer>`}
   </article>`;
 }
